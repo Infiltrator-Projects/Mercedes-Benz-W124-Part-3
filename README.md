@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz W124 · Part 3](previewimage.png)
 
+## History
+
+The 230 CE and 300 CE made their debut at Geneva in 1987. Mercedes-Benz shortened the 124 saloon’s wheelbase by 85 mm, lowered the roof and dispensed with a fixed centre pillar. Wide panels along the lower body distinguished the **C124** before a similar treatment spread to the rest of the range.
+
+Turning the coupé into an open four-seater required considerable structural work. Engineers reinforced the floor, sills and windscreen surround. Behind the rear passengers, a concealed rollover protection system could rise into position in an emergency while leaving the car’s profile clear with the roof folded.
+
+Mercedes-Benz presented the 300 CE-24 Cabriolet at Frankfurt in September 1991. The A124 revived a four-seat convertible tradition that had ended with the W111 two decades earlier. The later E-Class range included the six-cylinder E 36 AMG, and the last cabriolets left production in 1997.
+
 ## Installation
 
 1. [Download 900002124.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W124-Part-3/raw/refs/heads/main/production/900002124.zip).
