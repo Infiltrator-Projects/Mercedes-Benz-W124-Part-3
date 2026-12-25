@@ -14,8 +14,8 @@ Mercedes-Benz presented the 300 CE-24 Cabriolet at Frankfurt in September 1991. 
 
 ## Installation
 
-1. [Download 900002124.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W124-Part-3/raw/refs/heads/main/production/900002124.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900002124.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-W124-Part-3/raw/refs/heads/main/production/900002124.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900002124/workshopconfig.ini`.
 
 ## Vehicles

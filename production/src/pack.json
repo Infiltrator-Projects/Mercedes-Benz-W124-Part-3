@@ -29,14 +29,14 @@
         "$AVAILABLE 1992 1993",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.67372 2.24372",
-        "$LIGHT_FORWARD 0.61962 0.67372 2.24372",
-        "$LIGHT_BLINKER -0.77647 0.67469 2.19570",
-        "$LIGHT_BLINKER 0.77647 0.67469 2.19570",
-        "$LIGHT_BACKWARD -0.55337 0.65927 -2.25900",
-        "$LIGHT_BACKWARD 0.55337 0.65927 -2.25900",
-        "$LIGHT_BLINKER -0.74432 0.65927 -2.28680",
-        "$LIGHT_BLINKER 0.74432 0.65927 -2.28680",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.25250",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.25250",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.19850",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.19850",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.23750",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.23750",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.20950",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.20950",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.22650 -2.27389",
         "$COUNTRY 39003",
         "$SKILL_PERSONAL 1"
@@ -60,17 +60,17 @@
       ],
       "dimensions": {
         "length": 4.655,
-        "height": 1.386,
+        "height": 1.395,
         "axle_z": [
-          1.4795,
-          -1.2355
+          1.5895,
+          -1.1255
         ],
-        "wheel_radius": 0.3132,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "c124_230ce": {
@@ -87,14 +87,14 @@
         "$AVAILABLE 1987 1989",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.67372 2.24372",
-        "$LIGHT_FORWARD 0.61962 0.67372 2.24372",
-        "$LIGHT_BLINKER -0.77647 0.67469 2.19570",
-        "$LIGHT_BLINKER 0.77647 0.67469 2.19570",
-        "$LIGHT_BACKWARD -0.55337 0.65927 -2.25900",
-        "$LIGHT_BACKWARD 0.55337 0.65927 -2.25900",
-        "$LIGHT_BLINKER -0.74432 0.65927 -2.28680",
-        "$LIGHT_BLINKER 0.74432 0.65927 -2.28680",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.25250",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.25250",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.19850",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.19850",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.23750",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.23750",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.20950",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.20950",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.22650 -2.27389",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1"
@@ -118,17 +118,17 @@
       ],
       "dimensions": {
         "length": 4.655,
-        "height": 1.386,
+        "height": 1.395,
         "axle_z": [
-          1.4795,
-          -1.2355
+          1.5895,
+          -1.1255
         ],
-        "wheel_radius": 0.3132,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "c124_300ce": {
@@ -145,14 +145,14 @@
         "$AVAILABLE 1987 1989",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.67372 2.24372",
-        "$LIGHT_FORWARD 0.61962 0.67372 2.24372",
-        "$LIGHT_BLINKER -0.77647 0.67469 2.19570",
-        "$LIGHT_BLINKER 0.77647 0.67469 2.19570",
-        "$LIGHT_BACKWARD -0.55337 0.65927 -2.25900",
-        "$LIGHT_BACKWARD 0.55337 0.65927 -2.25900",
-        "$LIGHT_BLINKER -0.74432 0.65927 -2.28680",
-        "$LIGHT_BLINKER 0.74432 0.65927 -2.28680",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.25250",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.25250",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.19850",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.19850",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.23750",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.23750",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.20950",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.20950",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.22650 -2.27389",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1"
@@ -176,17 +176,17 @@
       ],
       "dimensions": {
         "length": 4.655,
-        "height": 1.386,
+        "height": 1.395,
         "axle_z": [
-          1.4795,
-          -1.2355
+          1.5895,
+          -1.1255
         ],
-        "wheel_radius": 0.3132,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "c124_300ce_24": {
@@ -203,14 +203,14 @@
         "$AVAILABLE 1989 1992",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.67372 2.24372",
-        "$LIGHT_FORWARD 0.61962 0.67372 2.24372",
-        "$LIGHT_BLINKER -0.77647 0.67469 2.19570",
-        "$LIGHT_BLINKER 0.77647 0.67469 2.19570",
-        "$LIGHT_BACKWARD -0.55337 0.65927 -2.25900",
-        "$LIGHT_BACKWARD 0.55337 0.65927 -2.25900",
-        "$LIGHT_BLINKER -0.74432 0.65927 -2.28680",
-        "$LIGHT_BLINKER 0.74432 0.65927 -2.28680",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.25250",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.25250",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.19850",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.19850",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.23750",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.23750",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.20950",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.20950",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.22650 -2.27389",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1"
@@ -234,17 +234,17 @@
       ],
       "dimensions": {
         "length": 4.655,
-        "height": 1.386,
+        "height": 1.395,
         "axle_z": [
-          1.4795,
-          -1.2355
+          1.5895,
+          -1.1255
         ],
-        "wheel_radius": 0.3132,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "c124_320ce": {
@@ -261,14 +261,14 @@
         "$AVAILABLE 1992 1993",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.67372 2.24372",
-        "$LIGHT_FORWARD 0.61962 0.67372 2.24372",
-        "$LIGHT_BLINKER -0.77647 0.67469 2.19570",
-        "$LIGHT_BLINKER 0.77647 0.67469 2.19570",
-        "$LIGHT_BACKWARD -0.55337 0.65927 -2.25900",
-        "$LIGHT_BACKWARD 0.55337 0.65927 -2.25900",
-        "$LIGHT_BLINKER -0.74432 0.65927 -2.28680",
-        "$LIGHT_BLINKER 0.74432 0.65927 -2.28680",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.25250",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.25250",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.19850",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.19850",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.23750",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.23750",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.20950",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.20950",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.22650 -2.27389",
         "$COUNTRY 39003",
         "$SKILL_PERSONAL 1"
@@ -292,17 +292,17 @@
       ],
       "dimensions": {
         "length": 4.655,
-        "height": 1.386,
+        "height": 1.395,
         "axle_z": [
-          1.4795,
-          -1.2355
+          1.5895,
+          -1.1255
         ],
-        "wheel_radius": 0.3132,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "c124_e200": {
@@ -319,14 +319,14 @@
         "$AVAILABLE 1995 1996",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.67372 2.24372",
-        "$LIGHT_FORWARD 0.61962 0.67372 2.24372",
-        "$LIGHT_BLINKER -0.77647 0.67469 2.19570",
-        "$LIGHT_BLINKER 0.77647 0.67469 2.19570",
-        "$LIGHT_BACKWARD -0.55337 0.65927 -2.25900",
-        "$LIGHT_BACKWARD 0.55337 0.65927 -2.25900",
-        "$LIGHT_BLINKER -0.74432 0.65927 -2.28680",
-        "$LIGHT_BLINKER 0.74432 0.65927 -2.28680",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.25250",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.25250",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.19850",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.19850",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.23750",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.23750",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.20950",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.20950",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.22650 -2.27389",
         "$COUNTRY 39003",
         "$SKILL_PERSONAL 1"
@@ -350,17 +350,17 @@
       ],
       "dimensions": {
         "length": 4.655,
-        "height": 1.386,
+        "height": 1.395,
         "axle_z": [
-          1.4795,
-          -1.2355
+          1.5895,
+          -1.1255
         ],
-        "wheel_radius": 0.3132,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "c124_e220": {
@@ -377,14 +377,14 @@
         "$AVAILABLE 1993 1996",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.67372 2.24372",
-        "$LIGHT_FORWARD 0.61962 0.67372 2.24372",
-        "$LIGHT_BLINKER -0.77647 0.67469 2.19570",
-        "$LIGHT_BLINKER 0.77647 0.67469 2.19570",
-        "$LIGHT_BACKWARD -0.55337 0.65927 -2.25900",
-        "$LIGHT_BACKWARD 0.55337 0.65927 -2.25900",
-        "$LIGHT_BLINKER -0.74432 0.65927 -2.28680",
-        "$LIGHT_BLINKER 0.74432 0.65927 -2.28680",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.25250",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.25250",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.19850",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.19850",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.23750",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.23750",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.20950",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.20950",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.22650 -2.27389",
         "$COUNTRY 39003",
         "$SKILL_PERSONAL 1"
@@ -408,17 +408,17 @@
       ],
       "dimensions": {
         "length": 4.655,
-        "height": 1.386,
+        "height": 1.395,
         "axle_z": [
-          1.4795,
-          -1.2355
+          1.5895,
+          -1.1255
         ],
-        "wheel_radius": 0.3132,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "c124_e320": {
@@ -435,14 +435,14 @@
         "$AVAILABLE 1993 1996",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.67372 2.24372",
-        "$LIGHT_FORWARD 0.61962 0.67372 2.24372",
-        "$LIGHT_BLINKER -0.77647 0.67469 2.19570",
-        "$LIGHT_BLINKER 0.77647 0.67469 2.19570",
-        "$LIGHT_BACKWARD -0.55337 0.65927 -2.25900",
-        "$LIGHT_BACKWARD 0.55337 0.65927 -2.25900",
-        "$LIGHT_BLINKER -0.74432 0.65927 -2.28680",
-        "$LIGHT_BLINKER 0.74432 0.65927 -2.28680",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.25250",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.25250",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.19850",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.19850",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.23750",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.23750",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.20950",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.20950",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.22650 -2.27389",
         "$COUNTRY 39003",
         "$SKILL_PERSONAL 1"
@@ -466,17 +466,17 @@
       ],
       "dimensions": {
         "length": 4.655,
-        "height": 1.386,
+        "height": 1.395,
         "axle_z": [
-          1.4795,
-          -1.2355
+          1.5895,
+          -1.1255
         ],
-        "wheel_radius": 0.3132,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "c124_e36amg": {
@@ -493,14 +493,14 @@
         "$AVAILABLE 1993 1996",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.67372 2.24372",
-        "$LIGHT_FORWARD 0.61962 0.67372 2.24372",
-        "$LIGHT_BLINKER -0.77647 0.67469 2.19570",
-        "$LIGHT_BLINKER 0.77647 0.67469 2.19570",
-        "$LIGHT_BACKWARD -0.55337 0.65927 -2.25900",
-        "$LIGHT_BACKWARD 0.55337 0.65927 -2.25900",
-        "$LIGHT_BLINKER -0.74432 0.65927 -2.28680",
-        "$LIGHT_BLINKER 0.74432 0.65927 -2.28680",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.25250",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.25250",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.19850",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.19850",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.23750",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.23750",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.20950",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.20950",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.22650 -2.27389",
         "$COUNTRY 39003",
         "$SKILL_PERSONAL 1"
@@ -524,17 +524,17 @@
       ],
       "dimensions": {
         "length": 4.655,
-        "height": 1.386,
+        "height": 1.395,
         "axle_z": [
-          1.4795,
-          -1.2355
+          1.5895,
+          -1.1255
         ],
-        "wheel_radius": 0.3132,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "a124_300ce_24": {
@@ -551,14 +551,14 @@
         "$AVAILABLE 1992 1993",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.67372 2.24372",
-        "$LIGHT_FORWARD 0.61962 0.67372 2.24372",
-        "$LIGHT_BLINKER -0.77647 0.67469 2.19570",
-        "$LIGHT_BLINKER 0.77647 0.67469 2.19570",
-        "$LIGHT_BACKWARD -0.55337 0.65927 -2.25900",
-        "$LIGHT_BACKWARD 0.55337 0.65927 -2.25900",
-        "$LIGHT_BLINKER -0.74432 0.65927 -2.28680",
-        "$LIGHT_BLINKER 0.74432 0.65927 -2.28680",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.25250",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.25250",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.19850",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.19850",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.23750",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.23750",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.20950",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.20950",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.22650 -2.27389",
         "$COUNTRY 39003",
         "$SKILL_PERSONAL 1"
@@ -582,17 +582,17 @@
       ],
       "dimensions": {
         "length": 4.655,
-        "height": 1.384,
+        "height": 1.39,
         "axle_z": [
-          1.4795,
-          -1.2355
+          1.5895,
+          -1.1255
         ],
-        "wheel_radius": 0.3132,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "a124_e200": {
@@ -609,14 +609,14 @@
         "$AVAILABLE 1994 1997",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.67372 2.24372",
-        "$LIGHT_FORWARD 0.61962 0.67372 2.24372",
-        "$LIGHT_BLINKER -0.77647 0.67469 2.19570",
-        "$LIGHT_BLINKER 0.77647 0.67469 2.19570",
-        "$LIGHT_BACKWARD -0.55337 0.65927 -2.25900",
-        "$LIGHT_BACKWARD 0.55337 0.65927 -2.25900",
-        "$LIGHT_BLINKER -0.74432 0.65927 -2.28680",
-        "$LIGHT_BLINKER 0.74432 0.65927 -2.28680",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.25250",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.25250",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.19850",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.19850",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.23750",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.23750",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.20950",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.20950",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.22650 -2.27389",
         "$COUNTRY 39003",
         "$SKILL_PERSONAL 1"
@@ -640,17 +640,17 @@
       ],
       "dimensions": {
         "length": 4.655,
-        "height": 1.384,
+        "height": 1.39,
         "axle_z": [
-          1.4795,
-          -1.2355
+          1.5895,
+          -1.1255
         ],
-        "wheel_radius": 0.3132,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "a124_e220": {
@@ -667,14 +667,14 @@
         "$AVAILABLE 1993 1997",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.67372 2.24372",
-        "$LIGHT_FORWARD 0.61962 0.67372 2.24372",
-        "$LIGHT_BLINKER -0.77647 0.67469 2.19570",
-        "$LIGHT_BLINKER 0.77647 0.67469 2.19570",
-        "$LIGHT_BACKWARD -0.55337 0.65927 -2.25900",
-        "$LIGHT_BACKWARD 0.55337 0.65927 -2.25900",
-        "$LIGHT_BLINKER -0.74432 0.65927 -2.28680",
-        "$LIGHT_BLINKER 0.74432 0.65927 -2.28680",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.25250",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.25250",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.19850",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.19850",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.23750",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.23750",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.20950",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.20950",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.22650 -2.27389",
         "$COUNTRY 39003",
         "$SKILL_PERSONAL 1"
@@ -698,17 +698,17 @@
       ],
       "dimensions": {
         "length": 4.655,
-        "height": 1.384,
+        "height": 1.39,
         "axle_z": [
-          1.4795,
-          -1.2355
+          1.5895,
+          -1.1255
         ],
-        "wheel_radius": 0.3132,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "a124_e320": {
@@ -725,14 +725,14 @@
         "$AVAILABLE 1993 1997",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.67372 2.24372",
-        "$LIGHT_FORWARD 0.61962 0.67372 2.24372",
-        "$LIGHT_BLINKER -0.77647 0.67469 2.19570",
-        "$LIGHT_BLINKER 0.77647 0.67469 2.19570",
-        "$LIGHT_BACKWARD -0.55337 0.65927 -2.25900",
-        "$LIGHT_BACKWARD 0.55337 0.65927 -2.25900",
-        "$LIGHT_BLINKER -0.74432 0.65927 -2.28680",
-        "$LIGHT_BLINKER 0.74432 0.65927 -2.28680",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.25250",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.25250",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.19850",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.19850",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.23750",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.23750",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.20950",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.20950",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.22650 -2.27389",
         "$COUNTRY 39003",
         "$SKILL_PERSONAL 1"
@@ -756,17 +756,17 @@
       ],
       "dimensions": {
         "length": 4.655,
-        "height": 1.384,
+        "height": 1.39,
         "axle_z": [
-          1.4795,
-          -1.2355
+          1.5895,
+          -1.1255
         ],
-        "wheel_radius": 0.3132,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "a124_e36amg": {
@@ -783,14 +783,14 @@
         "$AVAILABLE 1993 1997",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.67372 2.24372",
-        "$LIGHT_FORWARD 0.61962 0.67372 2.24372",
-        "$LIGHT_BLINKER -0.77647 0.67469 2.19570",
-        "$LIGHT_BLINKER 0.77647 0.67469 2.19570",
-        "$LIGHT_BACKWARD -0.55337 0.65927 -2.25900",
-        "$LIGHT_BACKWARD 0.55337 0.65927 -2.25900",
-        "$LIGHT_BLINKER -0.74432 0.65927 -2.28680",
-        "$LIGHT_BLINKER 0.74432 0.65927 -2.28680",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.25250",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.25250",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.19850",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.19850",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.23750",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.23750",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.20950",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.20950",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.22650 -2.27389",
         "$COUNTRY 39003",
         "$SKILL_PERSONAL 1"
@@ -814,17 +814,17 @@
       ],
       "dimensions": {
         "length": 4.655,
-        "height": 1.384,
+        "height": 1.39,
         "axle_z": [
-          1.4795,
-          -1.2355
+          1.5895,
+          -1.1255
         ],
-        "wheel_radius": 0.3132,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     }
   },

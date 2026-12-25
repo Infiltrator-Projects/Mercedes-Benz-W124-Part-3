@@ -90,12 +90,23 @@ def draw(index,control=False):
             t=i*tau/64
             disc(x+.89*r*cos(t),y+.89*r*sin(t),.65,'4a4d4c','rubber')
         count=10 if n=='wheel' else 16 if n=='hub' else 28 if series==12 else 30 if series==2003 else 10 if series>=200 else 15
+        if series==124:
+            for radius,colour in [(.615,'nickel'),(.556,'iron'),(.538,'d8dee1'),(.432,'nickel')]:
+                disc(x,y,r*radius,colour)
+            slots=15 if n=='alloy' else 8
+            for i in range(slots):
+                emit(f'<g transform="translate({x} {y}) rotate({360*i/slots})">')
+                t=.128 if slots==8 else .068
+                box(-r*t,-.53*r,r*t*2,.108*r,'49565c',2)
+                box(1-r*t,1-.53*r,r*t*2-2,.089*r,'171c23',2,m='cut')
+                emit('</g>')
+            count=0
         for i in range(count):
             emit(f'<g transform="translate({x} {y}) rotate({360*i/count})">')
             box(-r*.055,-r*.61,r*.11,r*.43,'nickel',1.1)
             box(-r*.04,-r*.57,r*.022,r*.32,'f6fffa',0,.76,'edge')
             emit('</g>')
-        for a,c in [(.44 if n!='alloy' else .31,'nickel'),(.39 if n!='alloy' else .235,'coat' if n=='hub' else 'iron')]:disc(x,y,a*r,c)
+        for a,c in [(.418 if series==124 else .44 if n!='alloy' else .31,'nickel'),(.367 if n!='alloy' else .235,'c1c7cd' if series==124 else 'coat' if n=='hub' else 'iron')]:disc(x,y,a*r,c)
         studs=10 if n=='wheel' else 5
         for i in range(studs):
             t=tau*i/studs;u=x+.27*r*cos(t);v=y+.27*r*sin(t)
@@ -124,6 +135,19 @@ def draw(index,control=False):
         if tail:
             box(0,0,w,h,'stop');box(0,.19*h,w,.24*h,'amber')
             box(.08*w if n=='lampL' else .74*w,.19*h,w*.18,h*.24,'lens')
+        elif n=='square':
+            box(0,0,w,h,'19232b',3,m='cut')
+            # Two reflector bowls behind a rectangular fluted cover.
+            split=.391 if series==124 else .366
+            for lo,hi in [(.012,split-.009),(split+.009,.988)]:
+                a=w*lo;b=w*(hi-lo)
+                box(a,2,b,h-4,'nickel',5)
+                box(a+2,5,b-4,h-10,'lens',5)
+                box(a+4,h*.15,b-8,h*.25,'f9fcff',3,.5,'lens')
+                box(a+5,h*.59,b-10,h*.13,'9bafba',2,.36,'lens')
+                box(a+2,h*.83,b-4,3,'eef5fa',0,.8,'edge')
+                for j in range(4,int(b-1),6):
+                    box(a+j,5,1,h-10,'536978',0,.35,'lens')
         elif n!='guard':
             box(0,0,w,h,'lens')
             pairs=[(.5,.5,.48)]
