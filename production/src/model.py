@@ -56,8 +56,12 @@ def config(k,v):
     return SimpleNamespace(k=k,f=f,L=L,W=W,H=H,A=A,Z=Z,B=B,C=C,U=U,V=V,late=late,rad=r,facelift=facelift,wide=wide,
         base=base,tail=tail,extra=extra,track=track,tyre=.225 if wide else .195 if f==124 else .185,
         coupe=coupe,opened=opened,amb=amb,estate=estate,beacons=lamps,exhaust=exhaust,form=section)
-def construct(k,v,level):
+def base_shape(k,v,level):
     return assemble(config(k,v),level=='lod1')
 
 def fittings_ini(k,v):
     return []
+
+def construct(k, v, level):
+    from refit import refit
+    return refit(k, level, base_shape(k, v, level))
